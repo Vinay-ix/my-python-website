@@ -1,0 +1,5 @@
+[
+  {"patient_id": "P001", "name": "Ram Kumar", "room": "101"},
+  {"patient_id": "P002", "name": "Sita Devi", "room": "102"},
+  {"patient_id": "P003", "name": "Asha Patel", "room": "103"}
+]

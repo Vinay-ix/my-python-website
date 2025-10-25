@@ -1,0 +1,65 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurse Alert Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Nurse Alert Dashboard</h1>
+
+        <div class="section">
+            <h2>Active Alerts</h2>
+            <div id="active-alerts" class="alerts"></div>
+        </div>
+
+        <div class="section">
+            <h2>Alert History (Last 50)</h2>
+            <div id="alert-history" class="alerts"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nurse Alert Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <header>
+        <h1>🩺 Nurse Alert Dashboard</h1>
+    </header>
+
+    <main>
+        <table id="alertTable">
+            <thead>
+                <tr>
+                    <th>Patient ID</th>
+                    <th>Name</th>
+                    <th>Bed No</th>
+                    <th>Ward</th>
+                    <th>Temperature</th>
+                    <th>BP</th>
+                    <th>Emergency</th>
+                </tr>
+            </thead>
+            <tbody id="alertTableBody">
+                <tr><td colspan="7">Waiting for alerts...</td></tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>Jetson Nano | Nurse Alert System</p>
+    </footer>
+</body>
+</html>
